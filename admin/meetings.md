@@ -186,6 +186,7 @@ newest year first. ToC to the left.
   [20.10.](divvun/meeting2026-10-20.md),
   [27.10.](divvun/meeting2026-10-27.md),
   [17.11.](divvun/meeting2026-11-17.md),
+  [24.11.](divvun/meeting2026-11-24.md),
 
 ### Divvun regular meetings last year
 
