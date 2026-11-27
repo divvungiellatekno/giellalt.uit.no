@@ -1,5 +1,7 @@
 # Our SVN repositories
 
+Most of our code and resources has been moved to GitHub. See the organisations [GiellaLT](https://github.com/giellalt), [Giellatekno](https://github.com/giellatekno) and [Divvun](https://github.com/divvun). Some things still exist in SVN, but this is in many cases older versions of things moved to GitHub.
+
 # Overview
 
 We have at the moment four online repositories:
@@ -13,20 +15,20 @@ We have at the moment four online repositories:
 
 ## langtech
 
-* browse online: [https://gtsvn.uit.no/langtech/trunk]
+* browse online: <https://gtsvn.uit.no/langtech/trunk>
 * check out: `svn co https://gtsvn.uit.no/langtech/trunk`
 
 ## biggies
 
-* browse online: [https://gtsvn.uit.no/biggies/trunk]
+* browse online: <https://gtsvn.uit.no/biggies/trunk>
 * check out: `svn co https://gtsvn.uit.no/biggies/trunk`
 
 ## freecorpus
 
-* browse online: [https://gtsvn.uit.no/freecorpus]
+* browse online: <https://gtsvn.uit.no/freecorpus>
 * check out: `svn co https://gtsvn.uit.no/freecorpus`
 
 ## speech
 
-* browse online: [https://gtsvn.uit.no/speech/trunk]
+* browse online: <https://gtsvn.uit.no/speech/trunk>
 * check out: `svn co https://gtsvn.uit.no/speech/trunk`
