@@ -367,7 +367,7 @@ So, in our case, we will use the command:
 Blobs in a storage account can be moved periodically to an even colder access
 tier, called _archive_. This is done by adding a policy rule.
 
-https://learn.microsoft.com/en-us/azure/storage/blobs/archive-blob?tabs=azure-cli
+<https://learn.microsoft.com/en-us/azure/storage/blobs/archive-blob?tabs=azure-cli>
 
 
 #### Create data collection rule (without rulefile)
@@ -514,8 +514,8 @@ destination, and syslog local4 facility as the source.
 ### Documentation
 
 - **Very** useful introduction to the entire thing:
-  https://trstringer.com/azure-monitor-agent-linux-syslog-systemd-journal/
+  <https://trstringer.com/azure-monitor-agent-linux-syslog-systemd-journal/>
 - On Ubuntu Server, `rsyslog` is the name of the syslog program that we have
   to configure.
-- DCR: https://learn.microsoft.com/en-us/azure/azure-monitor/essentials/data-collection-rule-overview
+- DCR: <https://learn.microsoft.com/en-us/azure/azure-monitor/essentials/data-collection-rule-overview>
 - ... Search azure on any of the buzzwords!
