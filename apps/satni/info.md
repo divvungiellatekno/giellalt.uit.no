@@ -32,13 +32,13 @@ This will install all dependencies.
 # Poking the backend app and get .json answers
 
 To list all dictionaries:
-[http://satni.uit.no:8080/exist/restxq/satni/dictionaries]
+<http://satni.uit.no:8080/exist/restxq/satni/dictionaries>
 
 To search for all lemmas in all dictionaries starting starting with "juol":
-[http://satni.uit.no:8080/exist/restxq/satni/search?query=juol]
+<http://satni.uit.no:8080/exist/restxq/satni/search?query=juol>
 
 To lookup the article on "juolgebáddi"
-[http://satni.uit.no:8080/exist/restxq/satni/article/juolgeb%C3%A1ddi]
+<http://satni.uit.no:8080/exist/restxq/satni/article/juolgeb%C3%A1ddi>
 
 # Meetings
 [Meetings](../../dicts/satni.org/index.html)

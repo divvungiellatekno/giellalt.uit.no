@@ -47,11 +47,11 @@ Constraint Grammar as a pattern-matcher to enhance  spell-checking.
 (this weaves in nicely with the prior discussion of modularity)
 
 Use of CG as a pattern-matcher to enhance spellcheck. \\
-[http://mokennon2.albion.edu/ojibwe.htm]
+<http://mokennon2.albion.edu/ojibwe.htm>
 
 * Your input was: *i can not eat*
 * Our translation of this sentence is: *gaawiin nindaa-wiisinisii* \\
-  [http://mokennon2.albion.edu//language.htm]
+  <http://mokennon2.albion.edu//language.htm>
 
 # Th three things to accomplish in the near future
 

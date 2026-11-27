@@ -4,7 +4,7 @@ Opne tema:
 * korleis representera fleirtydig segmentering
 * korleis kløyva ordform når kohort skal delast i to (etter at fleirtydig segmentering har vorte gjort eintydig)
 
-Jf [http://giellatekno.uit.no/bugzilla/show_bug.cgi?id=2162]
+Jf <http://giellatekno.uit.no/bugzilla/show_bug.cgi?id=2162>
 
 Bakgrunn: Vi bruker perl-script
 * preprocess

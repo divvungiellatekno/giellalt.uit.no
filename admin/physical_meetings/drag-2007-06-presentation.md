@@ -13,7 +13,7 @@ Trond parallellkorpus
     - testdoc: [Markansluska](https://giellalt.uit.no/proof/spelling/testing/spelltest-pl-forrest-Markansluska_publicbeta1.html)
     - testdoc 2: [kongeteksten](http://minaigi.no/index2.php?id=1152)
 * smj
-    - [https://giellalt.uit.no/proof/spelling/testing/spelltest-typos-pl-forrest-smj_20070614.html]
+    - <https://giellalt.uit.no/proof/spelling/testing/spelltest-typos-pl-forrest-smj_20070614.html>
 * hovudpoeng:
     - ikkje så mange falske alarmar (Tronds text)
     - kan retta store skrivefeil (dvs fleire feil i same ord, jf redigeringsavstand i Markansluska og smj-typos)

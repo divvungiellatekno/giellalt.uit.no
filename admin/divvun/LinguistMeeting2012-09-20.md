@@ -21,7 +21,7 @@ Alle har: `yaml tests enabled: no`, så vi hoppar over det no. Sjur installerer 
 
 # The snjierrá-bug
 
-[http://giellatekno.uit.no/bugzilla/show_bug.cgi?id=1436]
+<http://giellatekno.uit.no/bugzilla/show_bug.cgi?id=1436>
 
 The bad and the ugly suggestion:
 

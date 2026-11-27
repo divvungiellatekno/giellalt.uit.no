@@ -1,4 +1,4 @@
-* Sanakirjan url: [http://saanih.oahpa.no/]
+* Sanakirjan url: <http://saanih.oahpa.no/>
 * Työkansio / Bargokataloga: `main/techdoc/dicts/smndict`
 
 ##  Hankesuunnitelma / Prošeaktaplána

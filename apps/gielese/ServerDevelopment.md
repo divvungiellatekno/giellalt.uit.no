@@ -110,7 +110,7 @@ The short of it is to copy all this, and replace the password. If more
 is necessary, refer to docs. Token must be left blank.
 
 ```
-    [https://www.transifex.com]
+    <https://www.transifex.com>
     hostname = https://www.transifex.com
     password = yourpasswordgoeshere!
     token =

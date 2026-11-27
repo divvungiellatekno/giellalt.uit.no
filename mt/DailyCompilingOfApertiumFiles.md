@@ -50,7 +50,7 @@ If everything went well, you have new `.gz` files in the apertium folder.
 For Bokmål, we do not use the Giellatekno version, but the one
 on Apertium github, for nob:
 
-* [https://github.com/apertium/apertium-nob]
+* <https://github.com/apertium/apertium-nob>
 
 In the apertium-nob folder do:
 
@@ -64,8 +64,8 @@ make -j
 All language pairs (also the Giellatekno/Divvun ones, e.g. sme-sma) are
 stored on Apertium github:
 
-* [https://github.com/apertium/apertium-sme-nob]
-* [https://github.com/apertium/apertium-sme-sma]
+* <https://github.com/apertium/apertium-sme-nob>
+* <https://github.com/apertium/apertium-sme-sma>
 * etc. for other language pairs, cf. [the full list](https://github.com/apertium)
 
 For each language pair you must, in the folder of the language pair, set up

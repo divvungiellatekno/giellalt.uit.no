@@ -44,10 +44,10 @@ When the project is ready to be submitted, do as follows:
 
 [Apple's documentation](https://developer.apple.com/library/ios/documentation/userexperience/conceptual/mobilehig/IconMatrix.html)
 
-og: [https://developer.apple.com/library/ios/documentation/userexperience/conceptual/MobileHIG/AppIcons.html]
+og: <https://developer.apple.com/library/ios/documentation/userexperience/conceptual/MobileHIG/AppIcons.html>
 
 # Screenshots for the store pictures
 
 ## iOS
 
-[https://developer.apple.com/library/ios/documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/Appendices/Properties.html]
+<https://developer.apple.com/library/ios/documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/Appendices/Properties.html>

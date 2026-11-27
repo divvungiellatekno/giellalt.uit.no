@@ -76,7 +76,7 @@ Redigeringsavstand bør koma frå `accuracy-tester`, dvs Rust, og skrivast ut i 
 ```
 
 Tommi prøver å leggja inn dette, spør Brendan om hjelp om det trengst. Forslag til Rust-crate:
-[https://docs.rs/distance/0.4.0/distance/]
+<https://docs.rs/distance/0.4.0/distance/>
 
 #  Arbeid framover
 

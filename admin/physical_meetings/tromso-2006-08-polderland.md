@@ -35,11 +35,11 @@ The news server requires username and password, and does only allow connections
 from selected domains.
 
 ### Bugzilla
-[http://giellatekno.uit.no/bugzilla/] where you may register yourself
+<http://giellatekno.uit.no/bugzilla/> where you may register yourself
 
 ### Documentation
 To be found at:
-[http://www.divvun.no/]
+<http://www.divvun.no/>
 
 ## Agenda:
 
@@ -97,7 +97,7 @@ Coordination meetings every Tuesday morning, 9:30 unless agreed otherwise.
 ## Linguistic issues
 
 Basic grammar information can be found at:
-[http://www.risten.no/bakgrunn/gram/sme/index_no.html]
+<http://www.risten.no/bakgrunn/gram/sme/index_no.html>
 
 ### Tags for derivation
 These tags will get a common prefix (`+Der/` replacing +) in a near future.

@@ -30,7 +30,7 @@ Trond, ML ja Lene leat hupman MT-vahku sisdoalu birra. Dát lea evttohus:
 * árvvoštallat gielalaš meattáhusaid
 * árvvoštallat syntávssa
 * buohtastahttit dan golbma giellapára jorgalusaid kvaliteahta (WER)
-    - Evalueren: [http://xixona.dlsi.ua.es/~fran/eval/]
+    - Evalueren: <http://xixona.dlsi.ua.es/~fran/eval/>
 
 ## 2 Buoridit jorgalanfeaillaid
 

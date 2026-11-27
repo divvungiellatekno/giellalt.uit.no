@@ -94,9 +94,9 @@ in the following document.
 
 Other relevant docs:
 
-* [http://developer.android.com/tools/device.html]
-* [http://developer.android.com/tools/publishing/app-signing.html]
-* [http://stackoverflow.com/questions/17316910/phonegap-run-from-cli-with-release-and-self-signed-app-requires-me-to-patch-co]
+* <http://developer.android.com/tools/device.html>
+* <http://developer.android.com/tools/publishing/app-signing.html>
+* <http://stackoverflow.com/questions/17316910/phonegap-run-from-cli-with-release-and-self-signed-app-requires-me-to-patch-co>
 
 NB: before uploading a new release to the android app store, be sure to update the versionCode in the AndroidManifest.xml file.
 

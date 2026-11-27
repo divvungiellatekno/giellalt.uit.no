@@ -14,7 +14,7 @@ following:
     1. Davvisámi, version 2.2, 20111108-49612
     1. Julevsáme, version 2.2, 20111107-49546
     1. Åarjelsaemien, version 1.2, 20111108-49611
-1. go to [http://avvir.no/], copy a random news article, paste it into Word, and set the
+1. go to <http://avvir.no/>, copy a random news article, paste it into Word, and set the
   document language to North Sámi. Change the document layout to use at least 3
   columns. Turn on automatic hyphenation. The text should now be automatically
   hyphenated.

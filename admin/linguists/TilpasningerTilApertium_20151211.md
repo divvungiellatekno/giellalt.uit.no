@@ -144,7 +144,7 @@ Umogleg å laga reglar som fjernar V+N-samansetjingar (og prioriterer N+N):
 REMOVE sub1=N + sub0=V IF (sub1=N + sub0=N); # ingen syntaks for dette enno
 ```
 
-(frå [http://wiki.apertium.org/wiki/Subreadings#Wishlist] )
+(frå <http://wiki.apertium.org/wiki/Subreadings#Wishlist> )
 
 Dette diskuterte vi 19. mars:
 

@@ -32,7 +32,7 @@ ishockeyhistovrijegærja - standard + lemma
 
 ## orre + stoere (bug 1463)
 
-[http://giellatekno.uit.no/bugzilla/show_bug.cgi?id=1463]
+<http://giellatekno.uit.no/bugzilla/show_bug.cgi?id=1463>
 
 orre
 stoere

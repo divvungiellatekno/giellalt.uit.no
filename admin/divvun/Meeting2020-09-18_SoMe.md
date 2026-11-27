@@ -53,7 +53,7 @@ Så ja, vi bør ha.
 
 Sjur ber Brendan om å laga det, og setja opp ein robot som sender melding om
 releasar. Ny konto her:
-[https://twitter.com/divvun]
+<https://twitter.com/divvun>
 
 #  Rutinar
 

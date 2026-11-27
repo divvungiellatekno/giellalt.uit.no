@@ -62,7 +62,7 @@ Sjur har no ein betre versjon som tar omsyn til det, og ikkje inneheld desse for
 
 Lage flest mulig ordformer, eller innskrenke etter bruk?
 
-(Tidligere arbeid)[https://giellalt.github.io/lang/common/DerivationOverview.html]
+(Tidligere arbeid)<https://giellalt.github.io/lang/common/DerivationOverview.html>
 
 Sammensetninger: heller leksikalisere
 

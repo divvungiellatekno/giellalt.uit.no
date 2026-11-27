@@ -34,7 +34,7 @@ Vi vil ha felles abbr-fil, og vi må kopiere over CG-regler fra sme til andre sm
 
 Legge typiske attr-forkortelser til eget attr-leksikon, f.eks. hr.
 
-[https://de.wikipedia.org/wiki/Akronym]
+<https://de.wikipedia.org/wiki/Akronym>
 
 Aus den Anfangsbuchstaben oder -silben einer Wortgruppe oder eines Kompositums gebildete Abkürzung, die als Wort verwendet wird.
 
