@@ -2,7 +2,7 @@
 
 #### Are the processes running?
 
-Try (e.g.) <http://jorgal.uit.no>(jorgal.uit.no) (write "ja" and translate, the answer should be "og"). If you get no answer, the system is malfunctioning.
+Try (e.g.) [jorgal.uit.no](http://jorgal.uit.no) (write "ja" and translate, the answer should be "og"). If you get no answer, the system is malfunctioning.
 
 #### If machine translation is down, look at the *apy* process
 
