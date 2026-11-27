@@ -5,9 +5,9 @@
 The list of services and websites run on gtweb:
 
 - apertium
-  - <https://gtweb.uit.no/jorgal/>
-  - <https://gtweb.uit.no/mt/>
-  - <https://gtweb.uit.no/mt-testing/>
+  - <https://gtweb.uit.no/jorgal/> (sme-nob)
+  - <https://gtweb.uit.no/mt/> (sme-sma-sme, sme-smn-sme, sme-smj-sme)
+  - <https://gtweb.uit.no/mt-testing/> (all other apertium pairs with a Saami language)
 - "cgi-bin" <https://gtweb.uit.no/cgi-bin/>
 - korp
   - portal/index: <https://gtweb.uit.no/korp/>
