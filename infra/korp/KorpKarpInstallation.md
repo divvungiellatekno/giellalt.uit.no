@@ -84,5 +84,5 @@ egrep -v "(LEXICON| K |^\!)"
 
 # Meetings
 
-* 2013: [9.4.|meetings/130409.html]   // [4.12.](meetings/131204.html)
+* 2013: [9.4.](meetings/130409.html)   // [4.12.](meetings/131204.html)
 * 2014: [8.1..](meetings/140108.html)
