@@ -16,7 +16,6 @@ It should be at gtlabcontainerregistry.azurecr.io/forrest.
 - [Forrest howto](howto.html)
 - [Forrest status](status.html)
 - [Forrest layout](layout.html)
-- [Forrest improvements](improvements.html)
 - [Forrest i18n](i18n.html)
 - [Forrest DTD](dtd.html)
 - [Forrest Debugging](debugging.html)
