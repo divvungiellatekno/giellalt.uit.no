@@ -9,7 +9,7 @@ subversioned data repository works.
 
 # Intro
 
-The Freiburg-Helsinki-Tromsø Corpora are built in collaboration between the [Freiburg Research Group for Sámi Studies|http://www.skandinavistik.uni-freiburg.de/institut/forschung/saami], [Kielipankki|https://kitwiki.csc.fi/twiki/bin/view/FinCLARIN/KielipankkiKoti] in Helsinki, [Giellatekno](http://giellatekno.uit.no) in Tromsø, and members of the respective speech communities.
+The Freiburg-Helsinki-Tromsø Corpora are built in collaboration between the [Freiburg Research Group for Sámi Studies](http://www.skandinavistik.uni-freiburg.de/institut/forschung/saami), [Kielipankki](https://kitwiki.csc.fi/twiki/bin/view/FinCLARIN/KielipankkiKoti) in Helsinki, [Giellatekno](http://giellatekno.uit.no) in Tromsø, and members of the respective speech communities.
 
 Our approach is to combine knowledge and tools from the applied fields of Language Documentation (often focussing on ARCHIVING, rather than on annotation) and Language Technology (often focussing on WRITTEN, rather than on spoken language) with the main goal to annotating systematically and making available the largest possible variety of language samples for further corpus-based applied and theoretical research.
 
@@ -80,13 +80,13 @@ Description of [GRAID Annotation Conventions](GRAID.html) (used in WOSK)
 # Meetings
 
 ## General
-[21.05.2014|meetings/2014-05-21.html] [07.05.2014](meetings/2014-05-07.html)
+[21.05.2014](meetings/2014-05-21.html) [07.05.2014](meetings/2014-05-07.html)
 
 ## IKDP
-[11.04.2014|meetings/2014-04-11.html] [18.03.2014|meetings/2014-03-18.html] [13.01.2014](meetings/2014-01-13.html)
+[11.04.2014](meetings/2014-04-11.html) [18.03.2014](meetings/2014-03-18.html) [13.01.2014](meetings/2014-01-13.html)
 
 ## WOSK
-[14.05.2014|meetings/2014-05-14.html] [30.04.2014|meetings/2014-04-30.html] [08.04.2014](meetings/2014-04-08.html)
+[14.05.2014](meetings/2014-05-14.html) [30.04.2014](meetings/2014-04-30.html) [08.04.2014](meetings/2014-04-08.html)
 
 # Documentation of Related Projects in Collaboration with Giellatekno
 

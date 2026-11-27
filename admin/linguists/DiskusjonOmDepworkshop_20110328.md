@@ -62,7 +62,7 @@ Arbeidsspråk blir nordsamisk. Deltakarar kan snakke ad lib. Flerspråklig milj�
     - baskisk, finsk, ..
 * grafisk representasjon av dependensanalyser:
     - går dependenter til hoder eller omvendt (retning av piler)
-    - [INESS|http://iness.uib.no/] vs. [Francis](http://gtweb.uit.no/cgi-bin/wiki/index.php/Dependency_Treebank_Documentation) (praktisk) vs. Pekka (teoretisk)
+    - [INESS](http://iness.uib.no/) vs. [Francis](http://gtweb.uit.no/cgi-bin/wiki/index.php/Dependency_Treebank_Documentation) (praktisk) vs. Pekka (teoretisk)
 
 #  Forberedning
 

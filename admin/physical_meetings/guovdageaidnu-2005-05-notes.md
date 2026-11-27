@@ -146,8 +146,7 @@
         - a default text-chat going on all the time for all of us?
     - set up cvs mailings
     - Use iChat more effeciently, also for speech and video conferencing
-    - The coworkers are urged to read the [excellent monthly status
-   reports|http://divvun.no/adm/reports/monthoverview.html]
+    - The coworkers are urged to read the [excellent monthly status reports](http://divvun.no/adm/reports/monthoverview.html)
     - Get divvun.no online, with more "public" info
     - We would be helped with an "expert reference group", by suggestion consisting
    of: Pekka Sammallahti, Laila Palojärvi, Mikael Svonni and Per Jernsletten.

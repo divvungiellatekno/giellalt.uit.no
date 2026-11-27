@@ -17,8 +17,7 @@ Det som postes på fb må være nyhetsrelatert
 * Facebook-sida vår: https://www.facebook.com/Divvun/ - bør bli hovudkanal
 * Facebook-gruppa vår: https://www.facebook.com/groups/264676350297747 - bør
   fasast ut
-    - [Forandre navn til Archived
-    Divvun|https://www.facebook.com/help/312721188838183]
+    - [Forandre navn til Archived Divvun](https://www.facebook.com/help/312721188838183)
     - Stenge ned gruppa, link og tekst til sida - legge gruppa död
 
 * Facebook-personen vår: https://www.facebook.com/divvun.nuvvid - for at

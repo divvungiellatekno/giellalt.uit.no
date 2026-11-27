@@ -86,8 +86,7 @@ layout: two-cols-header
 * keyboards:
     - [mobile phone keyboards](http://divvun.no/keyboards/mobileindex.html)
     - [computer system keyboards](http://divvun.no/keyboards/desktopindex.html)
-    - the keyboards are built automatically from [very simple text
-   files|https://gtsvn.uit.no/langtech/trunk/keyboards/smj/smj_NO-mobile.yaml]
+    - the keyboards are built automatically from [very simple text files](https://gtsvn.uit.no/langtech/trunk/keyboards/smj/smj_NO-mobile.yaml)
 * [speech synthesis](http://divvun.no/tale/tale.html)
 * language learning:
     - [initial training on a mobile app](http://gielese.no/play/)
