@@ -22,7 +22,7 @@ Although this front page is in English, the other pages on the site may be in an
 ## Events
 
 <!-- - Planned events (none at the moment) -->
-- [Einspråklige samiske ordbøker (28.09.-02.10.2026)](https://giellalt.github.io/dicts/samileks/seminarprogram_2026.html)
+- [May 25th 2027 NoDaLiDa workshop: Grammar and Finite State NLP -- Rule-based and hybrid methods and tools for user communities](2027-cg/)
 - [Earlier events](events/)
 
 ## Tromsø Projects
