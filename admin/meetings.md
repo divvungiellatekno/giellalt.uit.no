@@ -88,6 +88,11 @@ newest year first. ToC to the left.
   - [28.3.11 Om depworkshop](linguists/DiskusjonOmDepworkshop_20110328.md)
   - [1.5.05 Om disambiguering](memos/disamb/Meeting_2006-01-05.md)
 
+### Planleggingsmøte
+
+- **2026:**
+  - [08.12.2026 Taleteknologi](divvun/meeting2026-12-08-Taleteknologi.md)
+
 ### Technical meetings
 
 - **2024:**
