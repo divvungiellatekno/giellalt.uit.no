@@ -18,7 +18,7 @@
 
 ----
 
-- publisering av datasetter/testsetter?
+- publisering av datasett/testsett?
     - teknisk - korleis gjer vi det?
 - LIA Sápmi - ny avtale?
     - praktisk overføring av lydmateriale frå UiO til UiT
