@@ -91,6 +91,7 @@ newest year first. ToC to the left.
 ### Planleggingsmøte
 
 - **2026:**
+  - [07.12.2026 Taleteknologi](divvun/meeting2026-12-07-Grammatikkontroll.md)
   - [08.12.2026 Taleteknologi](divvun/meeting2026-12-08-Taleteknologi.md)
 
 ### Technical meetings
