@@ -600,6 +600,8 @@ newest year first. ToC to the left.
 
 ## Divvun physical gatherings
 
+- **2026:**
+  [v50](physical_meetings/2026-v50-Tromsø.md)
 - **2024:**
   [v35](physical_meetings/2024-v35-Tromsø.md)
 - **2023:**
