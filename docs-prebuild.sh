@@ -6,6 +6,9 @@
 set -euo pipefail
 
 echo "docs-prebuild: building Slidev presentations"
-npm install -g @slidev/cli @slidev/theme-default @slidev/theme-seriph playwright-chromium
+# Always use the latest Slidev. Since 53.5.0 the MDC syntax (`mdc: true`,
+# used by our slides) needs the separate @slidev/addon-comark package.
+npm install -g @slidev/cli @slidev/addon-comark \
+    @slidev/theme-default @slidev/theme-seriph playwright-chromium
 chmod +x build-slidev.sh
 CI=true NODE_ENV=production ./build-slidev.sh
