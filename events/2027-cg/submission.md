@@ -9,7 +9,7 @@
 
 We invite regular papers, short papers, and demonstrations. Papers will be peer-reviewed. All submissions must follow the NoDaLiDa 2027 formatting guidelines. Template links and workshop submission instructions will be posted here.
 
-All submissions must follow [the ACL style files]( https://github.com/acl-org/acl-style-files) (we also recommend [ACL's overleaf template](https://www.overleaf.com/latex/templates/association-for-computational-linguistics-acl-conference/jvxskxpnznfj)). Papers must be submitted through OpenReview at https://openreview.net/group?id=NoDaLiDa/2027/Workshop/CG-FST_NLP.
+All submissions must follow [the ACL style files]( https://github.com/acl-org/acl-style-files) (we also recommend [ACL's overleaf template](https://www.overleaf.com/latex/templates/association-for-computational-linguistics-acl-conference/jvxskxpnznfj)). Papers must be submitted through OpenReview at <https://openreview.net/group?id=NoDaLiDa/2027/Workshop/CG-FST_NLP>.
 
 Regular and short papers must be anonymous: do not identify authors on the title page or through self-references. All submissions must be in PDF. Submissions that do not meet these requirements will be returned without review.
 
